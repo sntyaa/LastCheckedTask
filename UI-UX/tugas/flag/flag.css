@@ -1,0 +1,96 @@
+#japan {
+    width: 300px;
+    height: 200px;
+    background-color: white;
+    border: 2px solid #000;
+    display: flex;              
+    justify-content: center; 
+    align-items: center;   
+    position: relative;  
+}
+
+#circle {
+    width: 120px;
+    height: 120px;
+    background-color: #BC002D;
+    border-radius: 50%;
+}
+
+#taiwan {
+    width: 300px;
+    height: 200px;
+    background-color: #FE0000;
+    display: flex;
+}
+
+#taiwan-square {
+    width: 150px;
+    height: 100px;
+    background-color: #000095;
+    display: flex;              
+    justify-content: center; 
+    align-items: center;            
+}
+
+.sun {
+    width: 80px;
+}
+
+#georgia {
+    width: 300px;
+    height: 200px;
+    background-color: white;
+    display: flex;
+    border: 2px solid #000;
+    /* display: flex;              
+    justify-content: center; 
+    align-items: center;     */
+}
+
+#horizontal-tengah {
+    width: 300px;
+    height: 50px;
+    background-color: #DA291C;
+    position: absolute;
+    top: 650;
+}
+
+#vertikal-tengah {
+    width: 50px;
+    height: 200px;
+    background-color: #DA291C;
+    position: absolute;
+    left: 130;
+}
+
+.georgia-cross-kiri-atas {
+    width: 100px;
+    height: 70px;
+    position: absolute;
+    top: 575;
+    left: 20;
+}
+
+.georgia-cross-kiri-bawah {
+    width: 100px;
+    height: 70px;
+    position: absolute;
+    top: 700;
+    left: 20;
+}
+
+.georgia-cross-kanan-atas {
+    width: 100px;
+    height: 70px;
+    position: absolute;
+    top: 575;
+    left: 195;
+}
+
+.georgia-cross-kanan-bawah {
+    width: 100px;
+    height: 70px;
+    position: absolute;
+    top: 700;
+    left: 195;
+}

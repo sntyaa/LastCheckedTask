@@ -1,0 +1,17 @@
+.background {
+    border: 3px solid;
+    background: linear-gradient(to bottom, white 50%, red 50%);
+    width: 400px;
+    height: 200px;
+}
+
+
+    .circle {
+        width: 130px;
+        height: 130px;
+        background: linear-gradient(to bottom, red 50%, white 50% );
+        border-radius: 50%;
+        position: absolute;
+        left: 80px;
+        top: 46px;
+    }

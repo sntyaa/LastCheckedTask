@@ -1,0 +1,29 @@
+/* padding: kedalam */
+/* margin: keluar */
+/* reverse: kebalik/mundur */
+/* align-item: ga ikut alur (row/column) */
+/* justify-content: ikut alur */
+
+.kotak {
+    width: 300px;
+    height: 300px;
+    background-color: red;
+    border: black solid 10px;
+    margin: 40px;
+}
+
+.kotak2 {
+    height: 300px;
+    width: 300px;
+    display: flex;
+    flex-direction: row-reverse;
+    background-color: green;
+    border: black solid 10px;
+}
+
+.anak {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    border: blue solid 5px;
+}

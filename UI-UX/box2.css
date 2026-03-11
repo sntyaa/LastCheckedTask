@@ -1,0 +1,8 @@
+/* class (banyak), simbolnya miring */
+/* id (satu), simbolnya tagar */
+
+#kotak{
+    width: 100px;
+    height: 100px;
+    background-color:brown;
+}

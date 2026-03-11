@@ -1,0 +1,68 @@
+/* #bapak{
+    width:400px;
+    height: 400px;
+    background-color: red;
+    display: flex;
+    align-items: center;
+} */
+
+/* #anak1,#anak2,#anak3{
+    width: 22.3%;
+    height: 22.3%;
+    background-color: blue;
+    font-size: 40px;
+    color: white;
+    text-align: center;
+    border: 1px solid white;
+} */
+
+/* align-items: center; */
+/* justify-content: center; */
+
+/* align=item: tidak mengikuti alur */
+/* justify-content: mengikuti alur */
+/* alur: row & column */
+/* row: kanan-kiri */
+/* column: atas-bawah */
+
+#flag {
+    width: 400px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid;
+}
+
+#whiteback {
+    width: 100%;
+    height: 50%;
+    background-color: white;
+}
+
+#redback {
+    width: 100%;
+    height: 50%;
+    background-color: red;
+}
+
+#whitesmol {
+    width: 130px;
+    height: 70px;
+    background-color: white;
+    position: absolute;
+    top: 108;
+    left: 60;
+    border-radius: 0px 0px 200px 200px;
+
+}
+
+#redsmol {
+    width: 130px;
+    height: 70px;
+    background-color: red;
+    position: absolute;
+    top: 39;
+    left: 60;
+    /* kiri atas, kanan atas, kanan bawah, kiri bawah */
+    border-radius: 200px 200px 0px 0px;
+}

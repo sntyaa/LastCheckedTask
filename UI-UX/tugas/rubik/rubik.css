@@ -1,0 +1,34 @@
+.background{
+    width: 400px;
+    height: 400px;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+}
+
+.background-2, .background-3, .background-4 {
+    width: 100%;
+    height: 33.3%;
+    display: flex;
+}
+
+.kotak1, .kotak3, .kotak5, .kotak7, .kotak8, .kotak9 {
+    width: 100%;
+    height: 100%;
+    background-color: red;
+    border: 4px solid;
+}
+
+.kotak2, .kotak8, .kotak4, .kotak6 {
+    width: 100%;
+    height: 100%;
+    background-color: lightblue;
+    border: 4px solid;
+}
+
+.kotak4, .kotak6 {
+    width: 100%;
+    height: 100%;
+    background-color: green;
+    border: 4px solid;
+}
